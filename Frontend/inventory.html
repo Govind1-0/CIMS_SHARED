@@ -139,6 +139,25 @@
       .action-btn.delete       { color: var(--coral); border-color: rgba(224,123,115,.2); }
       .action-btn.delete:hover { background: rgba(224,123,115,.15); }
     }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    .main { min-width: 0; width: 100%; }
+
+@media (max-width: 768px) {
+  .content { padding: 12px; }
+  .stats-row { grid-template-columns: 1fr 1fr; gap: 10px; }
+
+  .toolbar { flex-direction: column; align-items: stretch; }
+  .search-wrap, .filter-select { width: 100%; min-width: 0; }
+
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+  .inv-table th:nth-child(3), .inv-table td:nth-child(3),
+  .inv-table th:nth-child(6), .inv-table td:nth-child(6) { display: none; }
+
+  .inv-table th, .inv-table td { padding: 10px 12px; font-size: 12px; }
+  .inv-table td:last-child > div { flex-wrap: wrap; }
+  .action-btn { padding: 5px 8px; font-size: 11px; }
+}
   </style>
 </head>
 <body>
